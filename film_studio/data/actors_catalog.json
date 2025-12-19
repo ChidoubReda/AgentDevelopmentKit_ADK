@@ -1,0 +1,74 @@
+[
+  {
+    "id": "A001",
+    "name": "Emma Laurent",
+    "age": 28,
+    "type": "lead",
+    "specialty": "romantic comedy",
+    "daily_rate": 3000,
+    "availability": "high"
+  },
+  {
+    "id": "A002",
+    "name": "Lucas Moreau",
+    "age": 35,
+    "type": "lead",
+    "specialty": "action, thriller",
+    "daily_rate": 4500,
+    "availability": "medium"
+  },
+  {
+    "id": "A003",
+    "name": "Sophie Bernard",
+    "age": 42,
+    "type": "supporting",
+    "specialty": "drama",
+    "daily_rate": 2000,
+    "availability": "high"
+  },
+  {
+    "id": "A004",
+    "name": "Marc Dubois",
+    "age": 55,
+    "type": "character",
+    "specialty": "comedy, character roles",
+    "daily_rate": 1800,
+    "availability": "high"
+  },
+  {
+    "id": "A005",
+    "name": "Léa Rousseau",
+    "age": 24,
+    "type": "lead",
+    "specialty": "sci-fi, fantasy",
+    "daily_rate": 2500,
+    "availability": "high"
+  },
+  {
+    "id": "A006",
+    "name": "Antoine Martin",
+    "age": 31,
+    "type": "supporting",
+    "specialty": "thriller, drama",
+    "daily_rate": 2200,
+    "availability": "medium"
+  },
+  {
+    "id": "A007",
+    "name": "Claire Petit",
+    "age": 39,
+    "type": "lead",
+    "specialty": "drama, romance",
+    "daily_rate": 3500,
+    "availability": "low"
+  },
+  {
+    "id": "A008",
+    "name": "Thomas Garcia",
+    "age": 26,
+    "type": "supporting",
+    "specialty": "comedy, action",
+    "daily_rate": 1500,
+    "availability": "high"
+  }
+]

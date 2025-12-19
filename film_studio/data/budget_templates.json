@@ -1,0 +1,17 @@
+{
+  "genre_modifiers": {
+    "romantic_comedy": 1.0,
+    "drama": 1.1,
+    "thriller": 1.2,
+    "action": 1.5,
+    "sci-fi": 1.8,
+    "fantasy": 1.7,
+    "documentary": 0.8
+  },
+  "equipment_packages": {
+    "basic": 500,
+    "standard": 1500,
+    "premium": 3000,
+    "cinema": 5000
+  }
+}

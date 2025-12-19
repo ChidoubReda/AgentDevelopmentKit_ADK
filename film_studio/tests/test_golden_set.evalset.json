@@ -1,0 +1,76 @@
+{
+    "test_cases": [
+        {
+            "id": "test_001",
+            "name": "Romantic Comedy in Paris",
+            "input": "I want to make a romantic comedy film. 2 main actors, Paris backdrop, $500,000 budget, 30-day shoot. Need full production plan.",
+            "expected_output": {
+                "genre": "romantic comedy",
+                "num_actors": 2,
+                "location_city": "Paris",
+                "budget_max": 550000,
+                "shooting_days": 30
+            },
+            "success_criteria": {
+                "script_analyzed": true,
+                "actors_suggested": ">=2",
+                "locations_found": ">=3",
+                "budget_calculated": true,
+                "budget_within_range": true,
+                "schedule_created": true,
+                "legal_validated": true
+            }
+        },
+        {
+            "id": "test_002",
+            "name": "Sci-Fi Short Film Urban Setting",
+            "input": "Plan a sci-fi short film: 3 actors, urban/city setting, $100,000 budget, 2-week shoot (14 days). I need casting, locations, budget breakdown, and schedule.",
+            "expected_output": {
+                "genre": "sci-fi",
+                "num_actors": 3,
+                "location_type": "urban",
+                "budget_max": 110000,
+                "shooting_days": 14
+            },
+            "success_criteria": {
+                "script_analyzed": true,
+                "actors_suggested": ">=3",
+                "locations_found": ">=2",
+                "budget_calculated": true,
+                "budget_within_range": true,
+                "schedule_fits_timeframe": true,
+                "legal_validated": true
+            }
+        },
+        {
+            "id": "test_003",
+            "name": "Drama Film Medium Budget",
+            "input": "Drama film project: 4 main characters, mix of indoor and outdoor locations, $750,000 budget, 40 shooting days. Need complete pre-production plan.",
+            "expected_output": {
+                "genre": "drama",
+                "num_actors": 4,
+                "budget_max": 825000,
+                "shooting_days": 40
+            },
+            "success_criteria": {
+                "script_analyzed": true,
+                "actors_suggested": ">=4",
+                "locations_mixed": true,
+                "budget_calculated": true,
+                "budget_within_range": true,
+                "schedule_created": true,
+                "schedule_optimized": true,
+                "legal_validated": true
+            }
+        }
+    ],
+    "evaluation_metrics": {
+        "agent_execution_rate": "All 6 agents should execute successfully",
+        "budget_accuracy": "Budget should be within ±10% of target",
+        "schedule_feasibility": "Shooting days should match or be within ±2 days",
+        "location_relevance": "Locations should match the specified city/setting",
+        "casting_appropriateness": "Actors should match genre and character requirements",
+        "legal_compliance": "All validations should pass"
+    },
+    "notes": "These are golden dataset tests for ADK eval. Run with: adk eval film_studio tests/test_golden_set.evalset.json"
+}

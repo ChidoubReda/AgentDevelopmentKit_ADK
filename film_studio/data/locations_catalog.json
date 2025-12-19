@@ -1,0 +1,42 @@
+[
+  {
+    "id": "L001",
+    "name": "Historic Chateau",
+    "type": "indoor",
+    "capacity": 50,
+    "daily_rate": 2000,
+    "permits_required": true
+  },
+  {
+    "id": "L002",
+    "name": "Modern Studio Loft",
+    "type": "indoor",
+    "capacity": 30,
+    "daily_rate": 800,
+    "permits_required": false
+  },
+  {
+    "id": "L003",
+    "name": "Urban Street (Controlled)",
+    "type": "outdoor",
+    "capacity": 100,
+    "daily_rate": 1500,
+    "permits_required": true
+  },
+  {
+    "id": "L004",
+    "name": "Park/Garden",
+    "type": "outdoor",
+    "capacity": 200,
+    "daily_rate": 500,
+    "permits_required": true
+  },
+  {
+    "id": "L005",
+    "name": "Industrial Warehouse",
+    "type": "indoor",
+    "capacity": 150,
+    "daily_rate": 1200,
+    "permits_required": false
+  }
+]
